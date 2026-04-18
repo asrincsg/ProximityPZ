@@ -1,0 +1,37 @@
+VERSION = 1,
+
+option ProximityVoiceChat.MaxHearingRange
+{
+    type = integer, min = 1, max = 100, default = 18,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_MaxHearingRange,
+}
+
+option ProximityVoiceChat.NoiseMultiplier
+{
+    type = double, min = 0.0, max = 5.0, default = 1.0,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_NoiseMultiplier,
+}
+
+option ProximityVoiceChat.VoiceAttractsZombies
+{
+    type = boolean, default = true,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_VoiceAttractsZombies,
+}
+
+option ProximityVoiceChat.WhisperThreshold
+{
+    type = double, min = 0.0, max = 1.0, default = 0.15,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_WhisperThreshold,
+}
+
+option ProximityVoiceChat.ShoutThreshold
+{
+    type = double, min = 0.0, max = 1.0, default = 0.65,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_ShoutThreshold,
+}
+
+option ProximityVoiceChat.UpdateIntervalTicks
+{
+    type = integer, min = 1, max = 60, default = 5,
+    page = ProximityVoiceChat, translation = ProximityVoiceChat_UpdateIntervalTicks,
+}

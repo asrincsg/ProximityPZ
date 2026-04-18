@@ -1,0 +1,7 @@
+name=Proximity Voice Chat
+id=ProximityVoiceChat
+description=Proximity-based voice chat. Zombies and the environment react to your real voice through your microphone. Nearby allies hear you only when close.
+poster=poster.png
+url=
+require=
+pack=ProximityVoiceChat
